@@ -44,16 +44,22 @@ Welcome to the drive wiki!
 **Pull:**
 ====
 
+ + What does a pull operation do?
+
+  A pull operation gets the manifest of content from your Google drive and tries to mirror the Google Drive's
+
+  content to your drive. This will entail downloading content from the cloud as well as deleting content that
+
+ is present on your local drive folder but not on your Google Drive.
 
  + How is a pull operation performed?
 
- + What does a pull operation do?
+  ** Performing a pull with no arguments will pull all the respective content in from the current path
 
-  A pull operation gets the manifest of content from your Google drive and tries to mirror its
+  ![drive pull](https://github.com/odeke-em/wiki_content/blob/master/drive/pull_all.png)
 
-  content to your drive. This will entail deleting content that is present on your local drive folder
-
-  but not on your Google Drive.
+  ** You can also pull from a specific path
+  ![drive pull](https://github.com/odeke-em/wiki_content/blob/master/drive/pull_specific.png)
 
 
 
@@ -69,7 +75,7 @@ Welcome to the drive wiki!
 
   ![drive push](https://github.com/odeke-em/wiki_content/blob/master/drive/pushing.png)
 
-**Publish `pub`**
+**Publish "pub"**
 ====
 
   + What does pub do?
@@ -113,4 +119,4 @@ Welcome to the drive wiki!
 
        * The moving can be performed with a rename, move or delete (rm)
 
-        ![drive unpub](https://github.com/odeke-em/wiki_content/blob/master/drive/push_to_delete.png)
+        ![drive unpub](https://github.com/odeke-em/wiki_content/blob/master/drive/push_to_trash.png)
