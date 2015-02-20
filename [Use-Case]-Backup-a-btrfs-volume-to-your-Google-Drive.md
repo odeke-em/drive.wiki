@@ -4,7 +4,7 @@ Let's assume the following things:
 - you have drive and the xz and openssl utilities installed, initialized and working properly on your machine    
 - you have a plain text file, `~/secretPassword`, which contains a passphrase to be used for the encryption of your backup
 
-First, `cd` to some place in your drive folder structure where you'd like your backup to reside, then:
+First, `cd` to some place in your drive folder structure on your local machine where you'd like your backup to reside, then:
 ```bash
 sudo btrfs subvolume snapshot -r /home /home/home.snap.ro # create a read-only snapshot of your volume
 sudo sync # make sure the subvolume has been written to disk
