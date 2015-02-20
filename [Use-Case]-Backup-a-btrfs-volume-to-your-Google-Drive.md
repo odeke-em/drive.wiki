@@ -7,6 +7,7 @@ Let's assume the following things:
 First, `cd` to some place in your drive folder structure where you'd like your backup to reside, then:
 ```bash
 sudo btrfs subvolume snapshot -r /home /home/home.snap.ro # create a read-only snapshot of your volume
+sudo sync # make sure the subvolume has been written to disk
 sudo btrfs send /home/home.snap.ro/ | xz -9 | openssl enc -aes-256-cbc -pass file:${HOME}/secretPassword | drive push -piped home.bak.xz.enc
 ```
 That's it!  
