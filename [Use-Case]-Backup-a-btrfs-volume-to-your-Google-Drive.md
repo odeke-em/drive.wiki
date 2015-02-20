@@ -1,7 +1,8 @@
 __WARNING: This backup method is very lightly tested and should probably not be relied upon__  
-Let's assume the following things:  
-- you have a btrfs subvolume that you'd like to backup mounted at `/home/`  
-- you have a plain text file, `~/secretPassword`, which contains a password to be used for encryption of your backup
+Let's assume the following things:
+- you have a btrfs subvolume that you'd like to backup mounted at `/home/`
+- you have drive and the xz and openssl utilities installed, initialized and working properly on your machine    
+- you have a plain text file, `~/secretPassword`, which contains a passphrase to be used for the encryption of your backup
 
 First, `cd` to some place in your drive folder structure where you'd like your backup to reside, then:
 ```bash
