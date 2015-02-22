@@ -12,4 +12,4 @@ drive pull -piped home.bak.xz.enc | openssl enc -d -aes-256-cbc -pass file:${HOM
 That's it!  
 You now have the read-only backup snapshot you made in `/restore/home.snap.ro` (or whatever you named it during backup). If you'd like, you can make it writable with `btrfs property set -ts /restore/home.snap.ro ro false`
 
-Also see: [Backup a btrfs volume to your Google Drive]([Use Case] Backup a btrfs volume to your Google Drive)
+Also see: [Backup a btrfs subvolume to your Google Drive]([Use Case] Backup a btrfs subvolume to your Google Drive)
