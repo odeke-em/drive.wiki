@@ -15,4 +15,4 @@ You now have a compressed, encrypted backup of your btrfs volume in your Google 
 
 Note that this likely will not work for volumes containing data that does not compress to below 5TB (Google Drive's file size limit).
 
-Also see: [Restore a btrfs volume backup from your Google Drive]([Use Case] Restore a btrfs volume backup from your Google Drive)
+Also see: [Restore a btrfs subvolume backup from your Google Drive]([Use Case] Restore a btrfs subvolume backup from your Google Drive)
