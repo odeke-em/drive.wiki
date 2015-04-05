@@ -27,9 +27,9 @@ Welcome to the drive wiki!
 =======
 
 
-   $> go get github.com/rakyll/drive/cmd/drive
+   $> go get -u github.com/odeke-em/drive/cmd/drive
 
-   Note: Running go install or go get github.com/rakyll/drive will not create an executable.
+   Note: Running go install or go get -u github.com/odeke-em/drive/cmd/drive will not create an executable.
 
 
 **Initializing a drive:**
