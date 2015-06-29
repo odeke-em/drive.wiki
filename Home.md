@@ -4,7 +4,7 @@ Welcome to the drive wiki!
 ======
 
 
-   + An installation of Go with version >= 1.2
+   + An installation of Go with version >= 1.3
 
      To check your go version:
 
