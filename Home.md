@@ -120,3 +120,8 @@ Welcome to the drive wiki!
        * The moving can be performed with a rename, move or delete (rm)
 
         ![drive unpub](https://github.com/odeke-em/wiki_content/blob/master/drive/push_to_trash.png)
+
+**De-init**
+======
+
+Currently there is no `deinit` command.  To remove a directory from `drive`'s knowledge, simply delete the `.gd` directory found within a previously `init`'d directory.
