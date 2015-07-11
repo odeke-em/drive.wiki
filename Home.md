@@ -124,4 +124,4 @@ Welcome to the drive wiki!
 **De-init**
 ======
 
-Currently there is no `deinit` command.  To remove a directory from `drive`'s knowledge, simply delete the `.gd` directory found within a previously `init`'d directory.
+Run `drive deinit`
