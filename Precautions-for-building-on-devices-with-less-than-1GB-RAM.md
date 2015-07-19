@@ -1,4 +1,4 @@
-Trying to install drive from source on devices with low memory (such Raspberry Pi, PogoPlug etc.) might throw an error like the following
+Trying to install drive from source on devices with low memory (such as Raspberry Pi, PogoPlug etc.) might throw an error like the following
 
 ```
 go get -u github.com/odeke-em/drive/cmd/drive
