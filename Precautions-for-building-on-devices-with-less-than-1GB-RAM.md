@@ -20,7 +20,7 @@ swapon /swap
 
 get and build drive as usual
 ```
-go get github.com/odeke-em/drive/cmd/drive
+go get -u github.com/odeke-em/drive/cmd/drive
 ```
 again, **as root**, disable swap and remove the file
 ```
