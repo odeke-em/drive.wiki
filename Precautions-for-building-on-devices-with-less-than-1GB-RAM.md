@@ -8,9 +8,9 @@ go build golang.org/x/text/unicode/norm: /usr/lib/go/pkg/tool/linux_arm/5g: sign
 
 On devices with low memory, it is highly recommended to use a swap-partition/file.
 
-If, for whatever reason, you do not want to use swap but still need to build drive from source (there are now [binaries](https://github.com/odeke-em/drive/releases) for armv6l) you can create a temporary swap file, build drive and delete the swapfile afterwards.
+If, for whatever reason, you do not want to use swap but still need to build drive from source (there are now [binaries](https://github.com/odeke-em/drive/releases) for armv6l) you can create a temporary swap file, build drive and delete the swap file afterwards.
 
-**as root**, create a 1GB swap-file
+**as root**, create a 1GB swap file
 ```
 fallocate -l 1G /swap
 mkswap /swap
