@@ -1,11 +1,11 @@
 You can coerce a MIME type when pushing or creating a new file remotely. This page provides a exhaustive list of all MIME type short keys supported by *drive*.
 
 ## Push
-It's possible to coerce a MIME type with Google Drive pushes using the `-coerce-mime` flag with a short-key. Example usage:
+It's possible to coerce a MIME type with Google Drive pushes using the `-coerced-mime` flag with a short-key. Example usage:
 
-    $ drive push -coerce-mime docx my_test_doc
+    $ drive push -coerced-mime docx my_test_doc
 
-Below is a list of short keys and corresponding MIME types you can use with the `-coerce-mime` flag.
+Below is a list of short keys and corresponding MIME types you can use with the `-coerced-mime` flag.
 
 Note that short keys use regular expression syntax. That is to say, `html?` (with a question mark) means you can either use `htm` or `html`; `te?xt` means you can either use `txt` or `text`, etc.
 
