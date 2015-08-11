@@ -30,15 +30,6 @@ Welcome to the drive wiki!
    $> go get -u github.com/odeke-em/drive/drive-gen && drive-gen
 
 
-**Initializing a drive:**
-=====
-
-
-  To setup/mount your Google Drive directory to path ~/GDRIVE
-  
-  ![drive init](https://github.com/odeke-em/wiki_content/blob/master/drive/init.png)
-
-
 **Env variables:**
 =====
 
