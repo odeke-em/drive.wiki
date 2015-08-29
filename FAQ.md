@@ -25,9 +25,9 @@
 ***
 
 
-   $> go get github.com/rakyll/drive/cmd/drive
+   $> go get github.com/odeke-em/drive/cmd/drive
 
-   Note: Running go install or go get github.com/rakyll/drive will not create an executable.
+   Note: Running go install or go get github.com/odeke-em/drive will not create an executable.
 
 
 **Initializing a drive:**
@@ -67,7 +67,7 @@
 
   ![drive push](https://github.com/odeke-em/wiki_content/blob/master/drive/pushing.png)
 
-*** Publish `pub`**
+**Publish "pub":**
 ***
 
   + What does pub do?
@@ -83,7 +83,7 @@
    ![drive pub non-existant](https://github.com/odeke-em/wiki_content/blob/master/drive/pub_unexistant.png)
 
 
-**Unpublish "unpub"**
+**Unpublish "unpub":**
 ***
 
 
