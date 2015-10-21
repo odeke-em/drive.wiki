@@ -12,11 +12,11 @@ $ DRIVE_SERVER_HOST=<yourHost> DRIVE_SERVER_PORT=<yourPort> DRIVE_SERVER_PUB_KEY
 Or you can permanently setup your private and public keys like this
 ```shell
 $ cat < ! >> ~/.bashrc && source ~/.bashrc
-$ export DRIVE_SERVER_HOST=<yourHost>
-$ export DRIVE_SERVER_PORT=<yourPort>
-$ export DRIVE_SERVER_PUB_KEY=<yourPubKey>
-$ export DRIVE_SERVER_PRIV_KEY=<yourPrivKey>
-$ !
+> export DRIVE_SERVER_HOST=<yourHost>
+> export DRIVE_SERVER_PORT=<yourPort>
+> export DRIVE_SERVER_PUB_KEY=<yourPubKey>
+> export DRIVE_SERVER_PRIV_KEY=<yourPrivKey>
+> !
 ```
 
 Once drive-server is setup, you can run it by
