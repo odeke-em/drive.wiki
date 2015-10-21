@@ -1,5 +1,6 @@
-[Live demo of drive qr share](https://www.youtube.com/watch?v=oGduwOTqC_Y)
-[Quick demo of drive qr share](https://www.youtube.com/watch?v=j2rGhWPFT9Q)
+- [Live demo of drive qr share](https://www.youtube.com/watch?v=oGduwOTqC_Y)
+
+- [Quick demo of drive qr share](https://www.youtube.com/watch?v=j2rGhWPFT9Q)
 
 In order for `drive qr files...` to work, firstly you'll need to make sure `drive-server` is running on a location of your choice and that your public and private keys match.
 
