@@ -43,6 +43,7 @@ $ source ~/.bashrc
 ```
 
 **Linux Terminal Character Encoding:**
+===
 
 If the spinner under `Resolving...` displays diamonds with question marks in them, your linux terminal is not displaying UTF-8 characters. Fix by editing `/etc/environment` and define `LANG`. For example, in the United States, here is what `/etc/environment` would look like after editing it:
 
