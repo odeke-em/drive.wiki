@@ -41,3 +41,16 @@ $ cat << ! >> ~/.bashrc
 > !
 $ source ~/.bashrc
 ```
+
+**Linux Terminal Character Encoding:**
+
+If the spinner under `Resolving...` displays diamonds with question marks in them, your linux terminal is not displaying UTF-8 characters. Fix by editing `/etc/environment` and define `LANG`. For example, in the United States, here is what `/etc/environment` would look like after editing it:
+
+    #
+    # This file is parsed by pam_env module
+    #
+    # Syntax: simple "KEY=VAL" pairs on separate lines
+    #
+    LANG=en_US.UTF-8
+
+After a reboot, your linux terminals will display all the characters instead of putting diamonds with question marks on the screen.
