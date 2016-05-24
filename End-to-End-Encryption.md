@@ -1,6 +1,6 @@
 # Versions
 
-The e2e encryption is designed to have multiple versions. This allows us to obsolete a version for encryption while still allowing decryption of files using the obsolete version. It works by writing the version used to encrypt as the first 32 bits of the file. During decryption the version is read back and we route the file to the correct decryption library. 
+The e2e encryption is designed to have multiple versions. This allows us to obsolete a version for encryption while still allowing decryption of files encrypted using obsolete versions. It works by writing the version used to encrypt as the first 32 bits of the file. During decryption the version is read back and we route the file to the correct decryption library. 
 
 # V1
 
