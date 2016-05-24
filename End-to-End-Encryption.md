@@ -33,10 +33,11 @@ The iterations, random salt, random IV, and encrypted message are hashed using a
 ### Encrypted Message Format
 
 ```
-                                    Message Format
-+------------------------------------------------------------------------------------------------+
-| Version(32) | scryptIterations(32) | randSalt(256) | randIV(128) | cipherText(...) | hmac(512) |
-+------------------------------------------------------------------------------------------------+
+                          Message Format
++--------------------------------------------------------------------+
+| Version | scryptIterations | randSalt | randIV | cipherText | hmac |
++--------------------------------------------------------------------+
+    (32)         (32)            (256)     (128)    (varies)    (512)
 ```
 
 ## Decryption
