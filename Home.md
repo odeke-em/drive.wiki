@@ -65,19 +65,19 @@ After a reboot, your linux terminals should display all the characters instead o
 
 ### ## To work in a cronjob with root 
 
-find your $GOPATH installation
-$ cd $GOPATH
+find your $GOPATH installation <br/>
+$ cd $GOPATH<br/>
 
-$GOPATH/bin/drive push your_mountpoint
-$GOPATH/bin/drive pull your_mountpoint
+$GOPATH/bin/drive push your_mountpoint<br/>
+$GOPATH/bin/drive pull your_mountpoint<br/>
 
-OR
+OR<br/>
 
-/path_GOPATH/bin/drive push -quiet /mnt/drive/ # it work with pull
+/path_GOPATH/bin/drive push -quiet /mnt/drive/ # it work with pull<br/>
 /path_GOPATH/bin/drive emptytrash -quiet /mnt/drive/
+<br/>
+EXAMPLE $GOPATH in folder /var/go/<br/>
 
-EXAMPLE $GOPATH in folder /var/go/
-
-/var/go/bin/drive push -quiet /your_mountpoint/
-/var/go/bin/drive emptytrash -quiet /your_mountpoint/
+/var/go/bin/drive push -quiet /your_mountpoint/<br/>
+/var/go/bin/drive emptytrash -quiet /your_mountpoint/<br/>
 
