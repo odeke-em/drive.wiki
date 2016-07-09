@@ -81,4 +81,9 @@ After a reboot, your linux terminals should display all the characters instead o
 
      /var/go/bin/drive push -quiet /your_mountpoint_here/
      /var/go/bin/drive emptytrash -quiet /your_mountpoint_here/
+     
+     #for found more options use
+     # drive man
+
+     
 
