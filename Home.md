@@ -67,7 +67,7 @@ After a reboot, your linux terminals should display all the characters instead o
      #Method one
 
 
-      #!/bin/bash
+     #!/bin/bash
      $GOPATH/bin/drive push -quiet /your_mountpoint_here/
      $GOPATH/bin/drive pull -quiet /your_mountpoint_here/
 
@@ -85,11 +85,12 @@ After a reboot, your linux terminals should display all the characters instead o
       export DATE=`date +%Y-%m-%d_%H_%M`
       tar -cvzf /mnt/drive/path of your drive/backup_example_$DATE.tar.gz --exclude=FOLDERTexample /home/example/
 
-      /your_$GOPATH /bin/drive push -quiet /mnt/drive/
+      /your_$GOPATH/bin/drive push -quiet /mnt/drive/
       /your_$GOPATH/bin/drive emptytrash -quiet /mnt/drive/
 
       } 2>&1 | tee /var/log/cron/backup.log
       ___________________________________________________________________________________
+      
       #EXAMPLE $GOPATH in folder /var/go/
       
       #!/bin/bash
