@@ -61,3 +61,23 @@ It may be easier to put it in `/etc/locale.conf` using `localectl` as follows:
 The system-wide locale can be overridden in each user session by creating or editing `~/.config/locale.conf`.
 
 After a reboot, your linux terminals should display all the characters instead of putting diamonds with question marks on the screen. If not, it could be that the locale was not generated. To generate a locale, first uncomment the corresponding line in `/etc/locale.gen`, save it, and `sudo locale-gen`. Another reboot should have it working properly.
+
+
+### ## To work in a cronjob with root 
+
+find your $GOPATH installation
+$ cd $GOPATH
+
+$GOPATH/bin/drive push your_mountpoint
+$GOPATH/bin/drive pull your_mountpoint
+
+OR
+
+/path_GOPATH/bin/drive push -quiet /mnt/drive/ # it work with pull
+/path_GOPATH/bin/drive emptytrash -quiet /mnt/drive/
+
+EXAMPLE $GOPATH in folder /var/go/
+
+/var/go/bin/drive push -quiet /your_mountpoint/
+/var/go/bin/drive emptytrash -quiet /your_mountpoint/
+
