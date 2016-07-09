@@ -63,22 +63,22 @@ The system-wide locale can be overridden in each user session by creating or edi
 After a reboot, your linux terminals should display all the characters instead of putting diamonds with question marks on the screen. If not, it could be that the locale was not generated. To generate a locale, first uncomment the corresponding line in `/etc/locale.gen`, save it, and `sudo locale-gen`. Another reboot should have it working properly.
 
 
-### ## Working in a cronjob with root <br/>
-     #Method one<br/>
+### ## Working in a cronjob with root 
+     #Method one
 
      $GOPATH/bin/drive push -quiet /your_mountpoint_here/
      $GOPATH/bin/drive pull -quiet /your_mountpoint_here/
 
-     #Method two<br/>
-     # find your $GOPATH installation <br/>
-     $ cd $GOPATH<br/>
-     $ pwd<br/>
+     #Method two
+     # find your $GOPATH installation 
+     $ cd $GOPATH
+     $ pwd
      
-     /path_GOPATH/bin/drive push -quiet /your_mountpoint_here/<br/>
-     /path_GOPATH/bin/drive emptytrash -quiet /your_mountpoint_here/<br/>
-     <br/><br/>
-     #EXAMPLE $GOPATH in folder /var/go/<br/>
+     /path_GOPATH/bin/drive push -quiet /your_mountpoint_here/
+     /path_GOPATH/bin/drive emptytrash -quiet /your_mountpoint_here/
+     
+     #EXAMPLE $GOPATH in folder /var/go/
 
-     /var/go/bin/drive push -quiet /your_mountpoint_here/<br/>
-     /var/go/bin/drive emptytrash -quiet /your_mountpoint_here/<br/>
+     /var/go/bin/drive push -quiet /your_mountpoint_here/
+     /var/go/bin/drive emptytrash -quiet /your_mountpoint_here/
 
