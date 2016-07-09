@@ -64,21 +64,21 @@ After a reboot, your linux terminals should display all the characters instead o
 
 
 ### ## Working in a cronjob with root <br/>
-#Method one<br/>
+     #Method one<br/>
 
-$GOPATH/bin/drive push -quiet /your_mountpoint_here/<br/>
-$GOPATH/bin/drive pull -quiet /your_mountpoint_here/<br/>
+     $GOPATH/bin/drive push -quiet /your_mountpoint_here/<br/>
+     $GOPATH/bin/drive pull -quiet /your_mountpoint_here/<br/>
 
-#Method two<br/>
-# find your $GOPATH installation <br/>
-$ cd $GOPATH<br/>
-$ pwd<br/>
+     #Method two<br/>
+     # find your $GOPATH installation <br/>
+     $ cd $GOPATH<br/>
+     $ pwd<br/>
 <br/>
-/path_GOPATH/bin/drive push -quiet /your_mountpoint_here/
-/path_GOPATH/bin/drive emptytrash -quiet /your_mountpoint_here/
+     /path_GOPATH/bin/drive push -quiet /your_mountpoint_here/<br/>
+     /path_GOPATH/bin/drive emptytrash -quiet /your_mountpoint_here/<br/>
 <br/><br/>
-#EXAMPLE $GOPATH in folder /var/go/<br/>
+     #EXAMPLE $GOPATH in folder /var/go/<br/>
 
-/var/go/bin/drive push -quiet /your_mountpoint_here/<br/>
-/var/go/bin/drive emptytrash -quiet /your_mountpoint_here/<br/>
+     /var/go/bin/drive push -quiet /your_mountpoint_here/<br/>
+     /var/go/bin/drive emptytrash -quiet /your_mountpoint_here/<br/>
 
