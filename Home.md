@@ -85,8 +85,8 @@ After a reboot, your linux terminals should display all the characters instead o
       export DATE=`date +%Y-%m-%d_%H_%M`
       tar -cvzf /mnt/drive/path of your drive/backup_example_$DATE.tar.gz --exclude=FOLDERTexample /home/example/
 
-      /your_$GOPATH/bin/drive push -quiet /mnt/drive/
-      /your_$GOPATH/bin/drive emptytrash -quiet /mnt/drive/
+      /your_$GOPATH/bin/drive push -quiet /your_mountpoint_here/
+      /your_$GOPATH/bin/drive emptytrash -quiet /your_mountpoint_here/
 
       } 2>&1 | tee /var/log/cron/backup.log
       ___________________________________________________________________________________
