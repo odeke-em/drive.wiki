@@ -66,20 +66,34 @@ After a reboot, your linux terminals should display all the characters instead o
 ### Working in a cronjob with or without root 
      #Method one
 
+
+      #!/bin/bash
      $GOPATH/bin/drive push -quiet /your_mountpoint_here/
      $GOPATH/bin/drive pull -quiet /your_mountpoint_here/
+
 
      #Method two
      # find your $GOPATH installation 
      $ cd $GOPATH
      $ pwd
-     
-     /path_GOPATH/bin/drive push -quiet /your_mountpoint_here/
-     /path_GOPATH/bin/drive emptytrash -quiet /your_mountpoint_here/
-     
-     #EXAMPLE $GOPATH in folder /var/go/
+      
+      example in script with log
+      ___________________________________________________________________________________
 
-     /var/go/bin/drive push -quiet /your_mountpoint_here/
+      #!/bin/bash
+      {
+      export DATE=`date +%Y-%m-%d_%H_%M`
+      tar -cvzf /mnt/drive/path of your drive/backup_example_$DATE.tar.gz --exclude=FOLDERTexample /home/example/
+
+      /your_$GOPATH /bin/drive push -quiet /mnt/drive/
+      /your_$GOPATH/bin/drive emptytrash -quiet /mnt/drive/
+
+      } 2>&1 | tee /var/log/cron/backup.log
+      ___________________________________________________________________________________
+      #EXAMPLE $GOPATH in folder /var/go/
+      
+      #!/bin/bash
+     /var/go/bin/drive push -quiet /your_mountpoint_here/ &&
      /var/go/bin/drive emptytrash -quiet /your_mountpoint_here/
      
      #for found more options use
