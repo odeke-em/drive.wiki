@@ -83,7 +83,7 @@ After a reboot, your linux terminals should display all the characters instead o
       #!/bin/bash
       {
       export DATE=`date +%Y-%m-%d_%H_%M`
-      tar -cvzf /mnt/drive/path of your drive/backup_example_$DATE.tar.gz --exclude=FOLDERTexample /home/example/
+      tar -cvzf /mnt/drive/path of your drive/backup_example_$DATE.tar.gz --exclude=FolderExample /example_your_mountpoint_here/
 
       /your_$GOPATH/bin/drive push -quiet /your_mountpoint_here/
       /your_$GOPATH/bin/drive emptytrash -quiet /your_mountpoint_here/
