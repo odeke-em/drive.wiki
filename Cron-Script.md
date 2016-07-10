@@ -1,6 +1,8 @@
 # ### Working in a cronjob
-     #
-     # find your $GOPATH installation with 
+     # to work with cronjobs usin
+     # drive command_here /mountpoint/  usually not work in all distribution
+     # but if y you add the path it work
+     # find your $GOPATH (drive installation folder is there) 
      
       $ which drive
       /var/go/bin/drive   #  => example $GOPATH folder installation or try with 
