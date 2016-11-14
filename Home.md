@@ -27,7 +27,7 @@ Welcome to the drive wiki!
 =======
 
 
-   $> go get -u github.com/odeke-em/drive/drive-gen && drive-gen
+   `$> go get -u github.com/odeke-em/drive/drive-gen && drive-gen`
 
 
 **Env variables:**
