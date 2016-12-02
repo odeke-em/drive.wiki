@@ -20,8 +20,7 @@ Welcome to the drive wiki!
 
       `export PATH=$GOPATH:$GOPATH/bin:${PATH}`
 
-
-
+If you experience any issue installing go on Ubuntu or Mint, please see the Troubleshooting section at the end of this page.
 
 **Installing drive, the program:**
 =======
@@ -63,6 +62,23 @@ The system-wide locale can be overridden in each user session by creating or edi
 After a reboot, your linux terminals should display all the characters instead of putting diamonds with question marks on the screen. If not, it could be that the locale was not generated. To generate a locale, first uncomment the corresponding line in `/etc/locale.gen`, save it, and `sudo locale-gen`. Another reboot should have it working properly.
 
 
+**Troubleshooting:**
+===
 
-     
+Some of `drive` users are having a hard time installing go 1.5+ on Ubuntu or Mint.
+A good and **super easy** alternative is to use https://github.com/moovweb/gvm.
+You can install and configure `gvm` using:
 
+```bash
+bash < <(curl -s -S -L https://raw.githubusercontent.com/moovweb/gvm/master/binscripts/gvm-installer)
+gvm install go1.4
+gvm use go1.4
+gvm install go1.5.2
+gvm use go1.5.2 --default
+```
+
+And then, you'll be able to install `drive` from master using:
+
+```bash
+go get -u github.com/odeke-em/drive/drive-gen && drive-gen
+```
