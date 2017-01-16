@@ -19,7 +19,7 @@ Then doing a new fresh drive init to pull the google drive account that you are 
 > $ drive init  
 
 Please use whichever paths make sense for your setup instead of "~/Documents" and "new_dirve_dir"
-Paste the url into web browser, copy initialisation token back into prompt. 
+Paste the URL into a web browser, copy initialisation token back into prompt. 
 
-A drive pull now will correctly initialize the path correctly
+A drive pull now will correctly initialize the path 
 > $ drive pull  
