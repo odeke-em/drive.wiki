@@ -1,3 +1,10 @@
+[@odeke says that](https://github.com/odeke-em/drive/issues/846#issuecomment-274036345) `boltdb is present to locally keep a copy of remote metadata information about each file so that it can detect conflicts as well as give it more information when a file changes.`
+
+There are two options, one restores the boltdb libraries and file into a working state.
+The second option removes the corrupt / broke boltdb file. 
+
+# Get it working with boltdb
+
 For those who are pulling a fresh code base on a new system using 
  > go get -u github.com/odeke-em/drive/cmd/drive
 
@@ -13,8 +20,8 @@ These can simply be solved by forcing the version of [boltdb](https://github.com
 
 Then doing a new fresh drive init to pull the google drive account that you are interested in. 
 
-> $ cd ~/Documents;   
-> $ mkdir new_drive_dir;  
+> $ cd ~/Documents  
+> $ mkdir new_drive_dir 
 > $ cd new_drive_dir  
 > $ drive init  
 
@@ -23,3 +30,12 @@ Paste the URL into a web browser, copy initialisation token back into prompt.
 
 A drive pull now will correctly initialize the path 
 > $ drive pull  
+
+# Remove the corrupt boltdb file
+
+As per this issue [844](https://github.com/odeke-em/drive/issues/844)
+You can also#  remove your boltdb database file.
+cd to your drive directory  
+> $ cd ~/Documents  
+> $ cd new_drive_dir  
+> $ rm .gd/drivedb
