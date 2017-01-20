@@ -1,7 +1,8 @@
 [@odeke says that](https://github.com/odeke-em/drive/issues/846#issuecomment-274036345) `boltdb is present to locally keep a copy of remote metadata information about each file so that it can detect conflicts as well as give it more information when a file changes.`
 
-There are two options, one restores the boltdb libraries and file into a working state.
-The second option removes the corrupt / broke boltdb file. 
+There are two options,  
+1. [restores the boltdb libraries and file into a working state.](https://github.com/odeke-em/drive/wiki/Boltdb-breaks-drive-with-(panic:-invalid-page-type:)-or-(panic:--above-high-water-mark)#get-it-working-with-boltdb)
+2. [removes the corrupt / broken boltdb file. ](https://github.com/odeke-em/drive/wiki/Boltdb-breaks-drive-with-(panic:-invalid-page-type:)-or-(panic:--above-high-water-mark)#remove-the-corrupt-boltdb-file)
 
 # Get it working with boltdb
 
@@ -39,3 +40,6 @@ cd to your drive directory
 > $ cd ~/Documents  
 > $ cd new_drive_dir  
 > $ rm .gd/drivedb
+
+This option should not be used as you are working around the why that the system is supposed to work. 
+Please update the wiki with your findings as to how this is working for you. 
