@@ -1,7 +1,8 @@
 [@odeke says that](https://github.com/odeke-em/drive/issues/846#issuecomment-274036345) `boltdb is present to locally keep a copy of remote metadata information about each file so that it can detect conflicts as well as give it more information when a file changes.`
 
 There are two options,
-The first option is now the recommended, and fastest. 
+The first option is now the recommended, and fastest.
+
 1. [removes the corrupt / broken boltdb file. ](https://github.com/odeke-em/drive/wiki/Boltdb-breaks-drive-with-(panic:-invalid-page-type:)-or-(panic:--above-high-water-mark)#remove-the-corrupt-boltdb-file)  
 
 2. [restores the boltdb libraries and file into a working state.](https://github.com/odeke-em/drive/wiki/Boltdb-breaks-drive-with-(panic:-invalid-page-type:)-or-(panic:--above-high-water-mark)#get-it-working-with-boltdb)  
