@@ -15,7 +15,6 @@ Update to the latest version
 As per this issue [844](https://github.com/odeke-em/drive/issues/844)
 You can remove your boltdb database file.
 cd to your drive directory  
-> $ cd ~/Documents  
 > $ cd some_drive_dir  
 > $ rm .gd/drivedb
 
@@ -37,7 +36,8 @@ You may encounter error reported in the following issues.
 * **#828, #844 panic: invalid page type: X: X** 
 * **#839 Pull fails with status 404**
 
-These can simply be solved by forcing the version of [boltdb](https://github.com/boltdb/bolt) that is used. 
+These can be solved by forcing the version of [boltdb](https://github.com/boltdb/bolt) that is used. 
+The latest updated versions of boltdb, and drive work without issues. 
 
 > $ cd $GOPATH/src/github.com/boltdb/bolt && git reset --hard 852d3024fa8d89dcc9a715bab6f4dcd7d59577dd  
 > $ drive-gen
